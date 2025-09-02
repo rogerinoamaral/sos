@@ -1,0 +1,41 @@
+#displayArea { min-height: 80px; }
+#hotCorner { width: 64px; height: 64px; }
+
+/* Blink sutil ao acionar SOS/ação */
+@keyframes sosBlink {
+  0% { background-color: rgba(255,255,255,0.1); }
+  50% { background-color: rgba(255,255,255,0.3); }
+  100% { background-color: rgba(255,255,255,0.1); }
+}
+.sos-blink { animation: sosBlink 0.5s ease-in-out; }
+
+/* Tema claro */
+body.light-mode {
+  background-color: #f8f9fa;
+  color: #212529;
+}
+body.light-mode #displayArea {
+  background-color: #e9ecef;
+  color: #212529;
+}
+body.light-mode .btn-dark {
+  background-color: #dee2e6;
+  color: #212529;
+}
+body.light-mode .bg-secondary {
+  background-color: #dee2e6 !important;
+}
+body.light-mode .navbar {
+  background-color: #f8f9fa !important;
+}
+body.light-mode .navbar .btn-outline-light {
+  color: #212529;
+  border-color: #212529;
+}
+body.light-mode .navbar .btn-outline-warning {
+  color: #856404;
+  border-color: #856404;
+}
+
+/* Ícone do tema */
+#themeIcon { font-size: 1.2rem; }
